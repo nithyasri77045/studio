@@ -16,7 +16,7 @@ export default function Header() {
         <div className="mr-4 flex items-center">
           <PenSquare className="h-6 w-6 mr-2 text-primary" />
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <span className="font-bold sm:inline-block font-headline text-lg">
+            <span className="font-bold sm:inline-block font-headline text-xl">
               Portfolio Canvas
             </span>
           </Link>
@@ -47,7 +47,7 @@ export default function Header() {
                   className="flex items-center gap-2 text-lg font-semibold"
                 >
                   <PenSquare className="h-6 w-6 text-primary" />
-                  <span className="font-headline">Portfolio Canvas</span>
+                  <span className="font-headline text-xl">Portfolio Canvas</span>
                 </Link>
                 {navLinks.map((link) => (
                   <Link
