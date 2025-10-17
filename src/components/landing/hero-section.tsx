@@ -14,6 +14,9 @@ export default function HeroSection() {
           <h1 className="text-4xl font-black tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-primary">
             Nithya
           </h1>
+          <h2 className="text-2xl font-bold tracking-tighter sm:text-3xl md:text-4xl font-headline">
+            Full Stack Developer
+          </h2>
           <p className="max-w-[700px] text-foreground/80 md:text-xl lg:mx-0 font-body text-lg">
             A passionate and creative developer with a knack for building beautiful and functional web applications. Eager to learn and grow in a collaborative environment.
           </p>
