@@ -5,9 +5,9 @@ import { AnimateOnScroll } from '../animate-on-scroll';
 const socialLinks = [
   {
     icon: Mail,
-    href: 'mailto:jane.doe@example.com',
+    href: 'mailto:nithya.doe@example.com',
     label: 'Email',
-    text: 'jane.doe@example.com',
+    text: 'nithya.doe@example.com',
   },
   {
     icon: Phone,
@@ -19,13 +19,13 @@ const socialLinks = [
     icon: Linkedin,
     href: '#',
     label: 'LinkedIn',
-    text: 'linkedin.com/in/janedoe',
+    text: 'linkedin.com/in/nithya',
   },
   {
     icon: Github,
     href: '#',
     label: 'GitHub',
-    text: 'github.com/janedoe',
+    text: 'github.com/nithya',
   },
 ];
 
@@ -59,7 +59,7 @@ export default function Footer() {
                 </span>
             </div>
           <p className="text-sm text-muted-foreground font-body">
-            &copy; {new Date().getFullYear()} Jane Doe. All rights reserved.
+            &copy; {new Date().getFullYear()} Nithya. All rights reserved.
           </p>
         </div>
       </div>
