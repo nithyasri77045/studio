@@ -11,7 +11,7 @@ export default function HeroSection() {
     <section id="home" className="w-full">
       <div className="container grid items-center justify-center gap-6 px-4 md:px-6 lg:grid-cols-2 lg:gap-10">
         <AnimateOnScroll className="space-y-4 text-center lg:text-left">
-          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-primary">
+          <h1 className="text-4xl font-black tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-primary">
             Nithya
           </h1>
           <p className="max-w-[700px] text-foreground/80 md:text-xl lg:mx-0 font-body text-lg">
