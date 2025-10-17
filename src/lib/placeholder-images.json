@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "A portrait of the user",
+      "imageUrl": "https://picsum.photos/seed/profile/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "project-1",
+      "description": "Screenshot of the first project",
+      "imageUrl": "https://picsum.photos/seed/project1/600/400",
+      "imageHint": "web application"
+    },
+    {
+      "id": "project-2",
+      "description": "Screenshot of the second project",
+      "imageUrl": "https://picsum.photos/seed/project2/600/400",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-3",
+      "description": "Screenshot of the third project",
+      "imageUrl": "https://picsum.photos/seed/project3/600/400",
+      "imageHint": "dashboard analytics"
+    }
+  ]
 }
